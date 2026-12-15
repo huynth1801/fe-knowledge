@@ -141,6 +141,15 @@ const topicsData: TopicItem[] = [
     codeSnippet: `pm2 reload ecosystem.config.js --update-env\nproxy_pass http://127.0.0.1:3000;`,
     keyInsight: 'Build trên runner GitHub 7GB RAM rồi rsync sang VPS giúp server 1GB RAM không bao giờ bị crash OOM.',
   },
+  {
+    id: 'senior-frontend-qa',
+    index: '15',
+    title: '30 Câu hỏi Phỏng vấn Frontend (Mid & Senior)',
+    count: '30 Q&A Việt hoá',
+    desc: 'Trọn bộ 30 câu hỏi & đáp án thực chiến về Storage, Critical CSS, Event Loop, React Fiber, XSS, JWT và Micro Frontends.',
+    codeSnippet: `// Từ Cookies/Storage, Critical CSS, Event Loop\n// đến React Fiber, Hydration & Micro Frontends\nconst mastery = await review30Questions();`,
+    keyInsight: 'Phỏng vấn Mid & Senior không chỉ kiểm tra code component, mà đánh giá tư duy hiệu năng, bảo mật và kiến trúc hệ thống.',
+  },
 ];
 
 export function TopicsListSection() {
@@ -155,7 +164,7 @@ export function TopicsListSection() {
             Curriculum
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[var(--text)] tracking-tight">
-            14 core frontend topics. All with runnable simulations &amp; guides.
+            15 core frontend topics. All with runnable simulations &amp; guides.
           </h2>
           <p className="text-base text-[var(--text-muted)] leading-relaxed">
             Hover or tap any topic to inspect code snippets and core mental models. Click to launch full interactive environments.

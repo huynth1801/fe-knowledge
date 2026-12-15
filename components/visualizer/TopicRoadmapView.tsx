@@ -96,6 +96,14 @@ const topicDetails: Record<
     interviewPoints: [],
     visualMockupDesc: '',
   },
+  'senior-frontend-qa': {
+    title: '30 Câu hỏi Phỏng vấn Frontend (Mid & Senior)',
+    subtitle: 'Bộ Q&A Việt hoá từ theSeniorDev',
+    icon: <Sparkles className="w-6 h-6 text-[#CC6745]" />,
+    description: 'Đã sẵn sàng hoạt động trong sổ tay tra cứu & luyện tập.',
+    interviewPoints: [],
+    visualMockupDesc: '',
+  },
   'bundle-optimization': {
     title: 'Tree Shaking & Lazy Loading',
     subtitle: 'ES Modules Static Analysis & Code Splitting',

@@ -33,6 +33,7 @@ import { AwsCloudflareCheatsheet } from '@/components/visualizer/cicd/AwsCloudfl
 import { VpsDeploymentCheatsheet } from '@/components/visualizer/cicd/VpsDeploymentCheatsheet';
 import { WebSecurityCheatsheet } from '@/components/visualizer/security/WebSecurityCheatsheet';
 import { BundleOptimizationCheatsheet } from '@/components/visualizer/perf/BundleOptimizationCheatsheet';
+import { SeniorFrontendQaCheatsheet } from '@/components/visualizer/interview/SeniorFrontendQaCheatsheet';
 import { CodeViewer } from '@/components/visualizer/CodeViewer';
 import { ExplanationPanel } from '@/components/visualizer/ExplanationPanel';
 import { ConsoleCard } from '@/components/visualizer/ConsoleCard';
@@ -101,6 +102,7 @@ function WorkbenchContent() {
   const isCiCdTopic = currentTopic === 'cicd-github-actions';
   const isAwsCloudflareTopic = currentTopic === 'aws-cloudflare-deployments';
   const isVpsTopic = currentTopic === 'vps-deploy-nginx-pm2';
+  const isSeniorQaTopic = currentTopic === 'senior-frontend-qa';
   const isSecurityTopic = currentTopic === 'web-security-csp-auth';
   const isTestingTopic = currentTopic === 'testing-visual-regression';
   const isRealtimeTopic = currentTopic === 'websocket-realtime';
@@ -253,6 +255,8 @@ function WorkbenchContent() {
                 <AwsCloudflareCheatsheet />
               ) : isVpsTopic ? (
                 <VpsDeploymentCheatsheet />
+              ) : isSeniorQaTopic ? (
+                <SeniorFrontendQaCheatsheet onNavigateTopic={handleSelectTopic} />
               ) : isSecurityTopic ? (
                 <WebSecurityCheatsheet />
               ) : isPrototypeTopic ? (

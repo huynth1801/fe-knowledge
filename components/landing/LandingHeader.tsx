@@ -57,30 +57,36 @@ export function LandingHeader() {
           className="hidden md:flex items-center gap-7 text-sm font-medium text-[var(--text-muted)]"
           aria-label="Main Navigation"
         >
-          <a
-            href="#visualizers"
+          <Link
+            href="/#visualizers"
             className="hover:text-[var(--text)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--focus-ring)] rounded-sm"
           >
             Visualizers
-          </a>
-          <a
-            href="#topics"
+          </Link>
+          <Link
+            href="/#topics"
             className="hover:text-[var(--text)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--focus-ring)] rounded-sm"
           >
             Topics
-          </a>
-          <a
-            href="#how-it-works"
+          </Link>
+          <Link
+            href="/#how-it-works"
             className="hover:text-[var(--text)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--focus-ring)] rounded-sm"
           >
             How it works
-          </a>
-          <a
-            href="#faq"
+          </Link>
+          <Link
+            href="/#faq"
             className="hover:text-[var(--text)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--focus-ring)] rounded-sm"
           >
             FAQ
-          </a>
+          </Link>
+          <Link
+            href="/interview-questions"
+            className="hover:text-[var(--text)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--focus-ring)] rounded-sm text-[var(--accent)] font-semibold"
+          >
+            30 Interview Q&amp;A
+          </Link>
           <a
             href="https://github.com/huuhuy1801/fe-visualizer"
             target="_blank"
@@ -122,34 +128,41 @@ export function LandingHeader() {
       {mobileMenuOpen && (
         <div className="md:hidden border-b border-[var(--border)] bg-[var(--bg)] px-4 pt-3 pb-5 space-y-3">
           <nav className="flex flex-col gap-2.5 text-sm font-medium text-[var(--text-muted)]">
-            <a
-              href="#visualizers"
+            <Link
+              href="/#visualizers"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-[var(--text)]"
             >
               Visualizers
-            </a>
-            <a
-              href="#topics"
+            </Link>
+            <Link
+              href="/#topics"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-[var(--text)]"
             >
               Topics
-            </a>
-            <a
-              href="#how-it-works"
+            </Link>
+            <Link
+              href="/#how-it-works"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-[var(--text)]"
             >
               How it works
-            </a>
-            <a
-              href="#faq"
+            </Link>
+            <Link
+              href="/#faq"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-[var(--text)]"
             >
               FAQ
-            </a>
+            </Link>
+            <Link
+              href="/interview-questions"
+              onClick={() => setMobileMenuOpen(false)}
+              className="py-1.5 text-[var(--accent)] font-semibold hover:opacity-80"
+            >
+              30 Interview Q&amp;A
+            </Link>
             <a
               href="https://github.com/huuhuy1801/fe-visualizer"
               target="_blank"

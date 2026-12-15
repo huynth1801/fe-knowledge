@@ -20,7 +20,8 @@ export type TopicId =
   | 'cicd-github-actions'
   | 'aws-cloudflare-deployments'
   | 'web-security-csp-auth'
-  | 'vps-deploy-nginx-pm2';
+  | 'vps-deploy-nginx-pm2'
+  | 'senior-frontend-qa';
 
 export interface TopicCategory {
   id: string;

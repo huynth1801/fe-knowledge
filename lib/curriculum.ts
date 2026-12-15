@@ -271,4 +271,21 @@ export const curriculumCategories: TopicCategory[] = [
       },
     ],
   },
+  {
+    id: 'interview-prep',
+    title: 'Phỏng vấn Thực chiến (Q&A)',
+    description: 'Bộ 30 câu hỏi và đáp án phỏng vấn Mid & Senior Frontend đã được Việt hoá chuẩn xác',
+    topics: [
+      {
+        id: 'senior-frontend-qa',
+        title: '30 Câu hỏi Phỏng vấn Mid & Senior',
+        subtitle: 'Storage, Performance, Critical CSS, Event Loop, React Fiber, XSS, JWT & Micro Frontends',
+        level: 'Senior',
+        isReady: true,
+        hasSimulation: false,
+        estimatedMinutes: 20,
+        badge: '30 Q&A Việt hoá',
+      },
+    ],
+  },
 ];

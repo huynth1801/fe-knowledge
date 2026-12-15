@@ -98,6 +98,11 @@ export function LandingFooter() {
                   Core Web Vitals &amp; INP
                 </Link>
               </li>
+              <li>
+                <Link href="/interview-questions" className="hover:text-[var(--text)] transition-colors text-[var(--accent)]">
+                  30 Câu hỏi Phỏng vấn (Mid &amp; Senior)
+                </Link>
+              </li>
             </ul>
           </div>
 

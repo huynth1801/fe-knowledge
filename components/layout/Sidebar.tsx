@@ -14,6 +14,7 @@ import {
   CheckSquare,
   ShieldCheck,
   GitPullRequest,
+  MessageSquareText,
   ChevronDown,
   X,
 } from 'lucide-react';
@@ -36,6 +37,7 @@ const categoryIcons: Record<string, React.ReactNode> = {
   'design-system': <Palette className="w-4 h-4 text-pink-700 shrink-0" />,
   'testing-qa': <CheckSquare className="w-4 h-4 text-violet-700 shrink-0" />,
   'devops-cicd': <GitPullRequest className="w-4 h-4 text-amber-700 shrink-0" />,
+  'interview-prep': <MessageSquareText className="w-4 h-4 text-[#BD5332] shrink-0" />,
 };
 
 export function Sidebar({ currentTopic, onSelectTopic, isOpen = true, onClose }: SidebarProps) {
